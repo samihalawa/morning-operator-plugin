@@ -1,9 +1,9 @@
 {
   "name": "morning-operator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Autonomous morning operator: detect and close the highest-leverage incomplete, partial, stale, or risky work each morning. Acts first, reports after. Sami's daily run-now protocol.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "samihalawaster@gmail.com"
   },
   "homepage": "https://github.com/samihalawa/morning-operator-plugin",
@@ -25,8 +25,8 @@
       "interface": {
         "displayName": "Morning Operator",
         "shortDescription": "Evidence-first work review",
-        "longDescription": "Run a one-off review of incomplete work using the connected tools and repositories available in your current environment. The bundled protocol inspects current context, compares claimed and verified state, prioritizes useful work, and reports concrete outcomes and remaining dependencies. It is Sami Halawa's personal operator protocol. It does not bundle email, calendar, CRM, deployment or browser services, and does not schedule recurring runs. Local repository checks require a desktop executor.",
-        "developerName": "Sami Halawa",
+        "longDescription": "Run a one-off review of incomplete work using the connected tools and repositories available in your current environment. The bundled protocol inspects current context, compares claimed and verified state, prioritizes useful work, and reports concrete outcomes and remaining dependencies. It is an Agents AI Ltd. workflow. It does not bundle email, calendar, CRM, deployment or browser services, and does not schedule recurring runs. Local repository checks require a desktop executor.",
+        "developerName": "Agents AI Ltd.",
         "category": "Productivity",
         "capabilities": [
           "Interactive"

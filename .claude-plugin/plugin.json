@@ -1,9 +1,9 @@
 {
   "name": "morning-operator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Autonomous morning operator: detect and close the highest-leverage incomplete, partial, stale, or risky work each morning. Acts first, reports after. Sami's daily run-now protocol.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "samihalawaster@gmail.com"
   },
   "homepage": "https://github.com/samihalawa/morning-operator-plugin",

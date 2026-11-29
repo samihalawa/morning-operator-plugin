@@ -1,6 +1,6 @@
 # Morning Operator privacy information
 
-Morning Operator is an instruction package maintained by Sami Halawa. It contains a personal workflow for a one-off review of current work. It does not bundle an MCP server, account, mailbox, CRM, browser service or publisher-operated data collection endpoint.
+Morning Operator is an instruction package maintained by Agents AI Ltd. It contains a personal workflow for a one-off review of current work. It does not bundle an MCP server, account, mailbox, CRM, browser service or publisher-operated data collection endpoint.
 
 When invoked, the assistant may inspect the repositories and connected sources available in the host and authorized for that request. Those tool calls can read or change records in the selected systems. Relevant content and results become part of the host conversation or artifacts it saves. The package does not independently implement storage, deletion or retention for those systems.
 
